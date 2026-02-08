@@ -93,6 +93,22 @@
   border-radius: 5px;
   box-shadow: 0 2px 4px rgba(9, 11, 10, 0.7);
 }
+
+.game-quiz-badge {
+  height: 15rem;
+  width: 100%;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  letter-spacing: 0.08rem;
+  text-transform: uppercase;
+  color: #f1d892;
+  background: linear-gradient(130deg, #08271c, #0f3a2a 50%, #1d5f43);
+  border: 1px solid rgba(241, 216, 146, 0.35);
+  box-shadow: inset 0 0 20px rgba(241, 216, 146, 0.2), 0 4px 12px rgba(2, 12, 9, 0.6);
+}
 .boxsmall:hover {
   transform: translatey(-10px);
 }

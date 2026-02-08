@@ -14,6 +14,20 @@ const Game = () => {
 
       <div className="resourcesbox">
         <div className="boxsmall game podcast">
+          <a href="/quiz">
+            <div className="img">
+              <div className="game-quiz-badge">Live Quiz</div>
+            </div>
+            <div className="text">
+              <h2>Finance Vault Quiz</h2>
+              <p className="game-byline-card">
+                Compete on speed, accuracy, and finance knowledge.
+              </p>
+            </div>
+          </a>
+        </div>
+
+        <div className="boxsmall game podcast">
           <a href="/games/wordle">
             <div className="img">
               <img src={WordleImg} alt="Wordle Game Cover" />

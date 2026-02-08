@@ -12,7 +12,22 @@ const firebaseConfig = {
   measurementId: process.env.REACT_APP_FIREBASE_MEASUREMENT_ID,
 };
 
-const app = initializeApp(firebaseConfig);
-const analytics = getAnalytics(app);
+const hasFirebaseConfig = Boolean(
+  firebaseConfig.apiKey &&
+    firebaseConfig.authDomain &&
+    firebaseConfig.projectId &&
+    firebaseConfig.appId
+);
+
+let app = null;
+let analytics = null;
+
+if (hasFirebaseConfig) {
+  app = initializeApp(firebaseConfig);
+  analytics = getAnalytics(app);
+} else {
+  // Firebase is optional for local dev; avoid crashing if env vars are missing.
+  console.warn("Firebase config missing. Skipping Firebase initialization.");
+}
 
 export { app, analytics };
